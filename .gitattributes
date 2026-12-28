@@ -1,0 +1,3 @@
+# Zeilenenden nie umwandeln: die .bat-Dateien und LIESMICH.txt brauchen CRLF,
+# so wie sie im Repository liegen (auch im ZIP-Download von GitHub).
+* -text

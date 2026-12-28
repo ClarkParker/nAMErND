@@ -1,0 +1,62 @@
+﻿==================================================
+  NameRnd  -  Namen filtern per Texterkennung
+==================================================
+
+NameRnd liest den Namen per Windows-Texterkennung vom Bildschirm und
+klickt so lange auf den Repeat-Knopf der Webseite, bis ein Name zum
+Filter passt.
+
+Voraussetzung: Windows 10 oder 11.
+Es muss nichts zusätzlich installiert werden.
+
+
+INSTALLIEREN:
+
+  1. Dieses ZIP komplett entpacken (Rechtsklick > "Alle extrahieren").
+  2. Doppelklick auf  install.bat
+     (Falls Windows warnt: "Weitere Informationen" > "Trotzdem ausführen".)
+  3. Danach liegt die Verknüpfung "NameRnd" auf dem Desktop.
+
+  Ohne Installation testen:  start.bat
+  Entfernen:                 uninstall.bat
+
+
+SO BENUTZT DU NAMERND:
+
+  1. "Bereich wählen" und einen Rahmen eng um den Namen ziehen.
+  2. "Repeat-Knopf zeigen" und einmal auf den Repeat-Knopf der
+     Webseite klicken.
+     "Testlesen" zeigt, was die App im Bereich liest.
+  3. Filter eintragen: "Beginnt mit" (z. B. A, Ma, Sch) und/oder
+     "Enthält" (z. B. wolf, star). Mehrere Einträge mit Komma trennen,
+     einer davon reicht. Sind beide Felder gefüllt, muss beides passen.
+  4. Start drücken oder Taste F8.
+
+  Anhalten: F8, der Stopp-Knopf, oder einfach die Maus bewegen.
+  Bei einem Treffer hält die App an, spielt einen Ton und zeigt den
+  Namen groß an. Erneut Start sucht weiter.
+
+
+EINSTELLUNGEN:
+
+  "Pause (ms)"  = Mindestwartezeit nach jedem Klick
+  "Max. Klicks" = Limit, 0 = ohne Limit
+  Drei Designs: Dark Glass, Frost Glass, Clear
+
+
+TIPPS:
+
+  - Das NameRnd-Fenster darf den Bereich und den Knopf nicht verdecken.
+  - Wird falsch gelesen: Rahmen enger ziehen oder die Webseite im
+    Browser größer zoomen (Strg und +).
+  - Bei mehreren Bildschirmen mit unterschiedlicher Skalierung den
+    Hauptbildschirm benutzen.
+  - Browserfenster nach dem Einrichten nicht mehr verschieben
+    oder scrollen.
+
+
+BEI PROBLEMEN:
+  Fehlerprotokoll in  %APPDATA%\NameRnd\error.log
+
+HINWEIS:
+  Alles läuft lokal, es wird nichts ins Internet gesendet.
